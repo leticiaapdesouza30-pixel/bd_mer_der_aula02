@@ -1,4 +1,4 @@
-**## 📚 Dicionário de Dados
+## 📚 Dicionário de Dados
 
 | 🗂️ Entidade | 🔑 Atribuição | 🔤 Tipo | 📏 Tamanho | 📝 Descrição |
 |:---|:---|:---|:---:|:---|
@@ -26,4 +26,4 @@
 | **Item_Venda** | `id_livro` | Inteiro | 11 | Identificador do livro, FK |
 | **Item_Venda** | `quantidade` | Inteiro | 11 | Quantidade de livros vendidos |
 | **Item_Venda** | `preco_unitario` | Decimal | 10,2 | Preço unitário do livro |
-| **Item_Venda** | `subtotal` | Decimal | 10,2 | Valor total dos itens |**
+| **Item_Venda** | `subtotal` | Decimal | 10,2 | Valor total dos itens |
